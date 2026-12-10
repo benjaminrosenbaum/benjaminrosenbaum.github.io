@@ -1,5 +1,5 @@
 STAT,STAT,bottom 10%,bottom 25%,bottom 33%,50/50,top 34%,top 25%,top 10%
-agreeable,conscientious,91,96,98,101,104,106,113
+agreeable,conscientious,92,96,98,101,104,106,113
 agreeable,open_to_exp,94,98,99,101,103,104,108
 agreeable,open_to_exp-conscientiou,37,43,45,49,52,55,58
 charisma,academics,1,2,3,4,5,5,6
@@ -57,7 +57,7 @@ composure,streetwise,2,3,3,3,4,4,5
 composure,subterfuge,3,3,3,4,4,5,5
 composure,survival,2,2,3,3,3,3,4
 composure,technology,2,3,3,3,4,4,6
-conscientious,open_to_exp,99,101,102,104,106,107,111
+conscientious,open_to_exp,99,101,102,103,105,107,110
 dexterity,academics,2,2,3,4,5,5,6
 dexterity,animal_ken,2,2,2,2,3,3,5
 dexterity,athletics,2,2,2,3,3,4,6
@@ -85,18 +85,18 @@ dexterity,streetwise,2,3,3,3,4,4,5
 dexterity,subterfuge,2,3,3,4,4,4,5
 dexterity,survival,2,2,2,3,3,3,5
 dexterity,technology,2,2,3,3,4,4,6
-emotional,agreeable,95,99,100,102,105,107,111
+emotional,agreeable,95,99,100,102,105,107,110
 emotional,conscientious,98,102,103,106,108,110,114
-emotional,extraverted,98,101,103,105,108,110,114
-emotional,open_to_exp,96,100,101,104,108,111,118
+emotional,extraverted,98,102,103,105,108,110,114
+emotional,open_to_exp,96,100,101,104,108,111,117
 extraverted,agreeable,94,98,99,101,104,105,107
 extraverted,conscientious,98,101,102,104,105,107,112
-extraverted,open_to_exp,98,101,102,104,105,107,110
-honest_humble,agreeable,89,94,96,99,101,103,107
-honest_humble,conscientious,94,97,98,101,104,106,113
-honest_humble,emotional,95,99,100,103,106,107,111
-honest_humble,extraverted,96,98,100,102,103,104,107
-honest_humble,open_to_exp,95,98,99,101,103,104,108
+extraverted,open_to_exp,99,101,102,103,105,106,110
+honest_humble,agreeable,90,94,96,99,102,103,107
+honest_humble,conscientious,93,97,98,101,104,106,113
+honest_humble,emotional,96,99,101,103,106,107,111
+honest_humble,extraverted,96,99,100,102,103,104,107
+honest_humble,open_to_exp,96,98,99,101,103,104,108
 intelligence,academics,2,3,3,4,5,5,7
 intelligence,animal_ken,2,2,3,3,4,4,5
 intelligence,athletics,2,3,3,3,4,4,5
@@ -260,4 +260,4 @@ wits,streetwise,2,2,2,3,4,4,5
 wits,subterfuge,2,3,3,4,4,5,6
 wits,survival,2,2,2,3,3,4,5
 wits,technology,2,2,3,3,4,4,6
-generated on,Mon Dec  7 15:01:08 CET 2026
+generated on,Thu Dec 10 12:37:10 CET 2026
