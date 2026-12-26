@@ -1,6 +1,6 @@
 <h2>Statistics for Hunter: Deeper State</h2>
 <p>as of
-Mon Dec 21 17:49:33 CET 2026
+Sat Dec 26 17:45:57 CET 2026
 </p><p> <b>COV</b> is the coefficient of variance, a unitless measure of how broad the curve is, stdev/mean. A high <b>COV</b> means that the stat varies a lot between different playthroughs.</p>
 <p> <b>COV2</b> is COV using max instead of mean, better for non-normal right-tailed distributions. In other words, if a stat starts out at 0 instead of 50, <b>COV2</b> will be a better measure than COV of how much it varies.</p>
 <p><b>PMODE</b> is what proportion are the mode, to identify untouched stats. A <b>PMODE</b> of 100% means that the stat is always the same in every playthrough; <b>PMODE</b> is the percentage of time that the game never touches that stat.
@@ -252,6 +252,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
+    <td>rep_bureau</td>
+    <td>51.02</td>
+    <td>51.00</td>
+    <td>1.45</td>
+    <td>2.84%</td>
+    <td>54</td>
+    <td>2.68%</td>
+    <td>-52.80%</td>
+    <td>48</td>
+  </tr>
+  <tr>
     <td>athletics</td>
     <td>0.83</td>
     <td>0.00</td>
@@ -296,15 +307,15 @@ Mon Dec 21 17:49:33 CET 2026
     <td>1</td>
   </tr>
   <tr>
-    <td>rep_bureau</td>
-    <td>50.44</td>
-    <td>51.00</td>
-    <td>0.85</td>
-    <td>1.69%</td>
-    <td>51</td>
-    <td>1.67%</td>
+    <td>rep_firstlight</td>
+    <td>21.66</td>
+    <td>20.00</td>
+    <td>2.36</td>
+    <td>10.89%</td>
+    <td>30</td>
+    <td>7.86%</td>
     <td>-64.20%</td>
-    <td>48</td>
+    <td>20</td>
   </tr>
   <tr>
     <td>melee</td>
@@ -395,17 +406,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>rep_firstlight</td>
-    <td>20.81</td>
-    <td>20.00</td>
-    <td>1.61</td>
-    <td>7.73%</td>
-    <td>24</td>
-    <td>6.70%</td>
-    <td>-79.80%</td>
-    <td>20</td>
-  </tr>
-  <tr>
     <td>larceny</td>
     <td>0.21</td>
     <td>0.00</td>
@@ -487,13 +487,13 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>dutiful_child_like</td>
-    <td>42.22</td>
+    <td>42.72</td>
     <td>42.00</td>
-    <td>2.22</td>
-    <td>5.26%</td>
-    <td>48</td>
-    <td>4.63%</td>
-    <td>-27.80%</td>
+    <td>2.30</td>
+    <td>5.37%</td>
+    <td>50</td>
+    <td>4.59%</td>
+    <td>-22.80%</td>
     <td>38</td>
   </tr>
   <tr>
@@ -897,6 +897,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>26.86%</td>
     <td>-35.80%</td>
     <td>1</td>
+  </tr>
+  <tr>
+    <td>intel</td>
+    <td>3.66</td>
+    <td>3.00</td>
+    <td>2.54</td>
+    <td>69.51%</td>
+    <td>11</td>
+    <td>23.10%</td>
+    <td>-37.00%</td>
+    <td>0</td>
   </tr>
   <tr>
     <td>pc_aggr_wounds_end_ch1</td>
@@ -1596,13 +1607,24 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>mv_wits_tested</td>
-    <td>1.94</td>
+    <td>2.05</td>
     <td>2.00</td>
-    <td>1.57</td>
-    <td>80.78%</td>
-    <td>6</td>
-    <td>26.17%</td>
+    <td>1.67</td>
+    <td>81.70%</td>
+    <td>7</td>
+    <td>23.93%</td>
     <td>-25.60%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_intelligence_tested</td>
+    <td>2.36</td>
+    <td>2.00</td>
+    <td>1.24</td>
+    <td>52.33%</td>
+    <td>6</td>
+    <td>20.58%</td>
+    <td>-29.60%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -1639,17 +1661,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>3</td>
   </tr>
   <tr>
-    <td>mv_intelligence_tested</td>
-    <td>2.06</td>
-    <td>2.00</td>
-    <td>1.00</td>
-    <td>48.81%</td>
-    <td>5</td>
-    <td>20.07%</td>
-    <td>-35.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
     <td>mv_strength_tested</td>
     <td>2.90</td>
     <td>3.00</td>
@@ -1672,6 +1683,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
+    <td>mv_melee_tested</td>
+    <td>1.74</td>
+    <td>1.00</td>
+    <td>1.60</td>
+    <td>91.52%</td>
+    <td>7</td>
+    <td>22.80%</td>
+    <td>-35.80%</td>
+    <td>0</td>
+  </tr>
+  <tr>
     <td>mv_kimball_like_altered</td>
     <td>1.66</td>
     <td>2.00</td>
@@ -1683,15 +1705,26 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_melee_tested</td>
-    <td>1.74</td>
+    <td>mv_intel_altered</td>
+    <td>1.43</td>
     <td>1.00</td>
-    <td>1.60</td>
-    <td>91.52%</td>
-    <td>7</td>
-    <td>22.80%</td>
-    <td>-35.80%</td>
+    <td>1.13</td>
+    <td>78.53%</td>
+    <td>5</td>
+    <td>22.52%</td>
+    <td>-37.00%</td>
     <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_rep_bureau_altered</td>
+    <td>3.17</td>
+    <td>3.00</td>
+    <td>0.99</td>
+    <td>31.28%</td>
+    <td>6</td>
+    <td>16.51%</td>
+    <td>-37.20%</td>
+    <td>1</td>
   </tr>
   <tr>
     <td>mv_the_journo_like_altered</td>
@@ -1716,15 +1749,26 @@ Mon Dec 21 17:49:33 CET 2026
     <td>2</td>
   </tr>
   <tr>
-    <td>mv_rep_bureau_altered</td>
-    <td>2.97</td>
-    <td>3.00</td>
-    <td>0.93</td>
-    <td>31.31%</td>
-    <td>6</td>
-    <td>15.52%</td>
-    <td>-40.60%</td>
-    <td>1</td>
+    <td>mv_dutiful_child_like_altered</td>
+    <td>1.49</td>
+    <td>1.00</td>
+    <td>0.89</td>
+    <td>60.09%</td>
+    <td>4</td>
+    <td>22.35%</td>
+    <td>-38.00%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_resolve_tested</td>
+    <td>1.48</td>
+    <td>1.00</td>
+    <td>0.90</td>
+    <td>60.79%</td>
+    <td>5</td>
+    <td>17.97%</td>
+    <td>-39.40%</td>
+    <td>0</td>
   </tr>
   <tr>
     <td>mv_awareness_tested</td>
@@ -1738,14 +1782,25 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_dutiful_child_like_altered</td>
-    <td>1.27</td>
+    <td>mv_test_result</td>
+    <td>2.25</td>
+    <td>2.00</td>
+    <td>1.28</td>
+    <td>56.82%</td>
+    <td>4</td>
+    <td>31.91%</td>
+    <td>-44.80%</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>mv_academics_tested</td>
+    <td>0.58</td>
     <td>1.00</td>
-    <td>0.82</td>
-    <td>64.74%</td>
+    <td>0.59</td>
+    <td>102.74%</td>
     <td>3</td>
-    <td>27.49%</td>
-    <td>-45.60%</td>
+    <td>19.79%</td>
+    <td>-47.60%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -1760,17 +1815,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_resolve_tested</td>
-    <td>1.31</td>
-    <td>1.00</td>
-    <td>0.82</td>
-    <td>62.79%</td>
-    <td>5</td>
-    <td>16.43%</td>
-    <td>-49.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
     <td>mv_exterminationist_altered</td>
     <td>4.99</td>
     <td>5.00</td>
@@ -1780,17 +1824,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>12.37%</td>
     <td>-49.20%</td>
     <td>3</td>
-  </tr>
-  <tr>
-    <td>mv_academics_tested</td>
-    <td>0.51</td>
-    <td>1.00</td>
-    <td>0.53</td>
-    <td>103.38%</td>
-    <td>3</td>
-    <td>17.71%</td>
-    <td>-50.00%</td>
-    <td>0</td>
   </tr>
   <tr>
     <td>mv_d_envy_altered</td>
@@ -1859,7 +1892,7 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_gabriel_like_altered</td>
+    <td>mv_pineda_like_altered</td>
     <td>2.23</td>
     <td>2.00</td>
     <td>0.64</td>
@@ -1870,7 +1903,7 @@ Mon Dec 21 17:49:33 CET 2026
     <td>1</td>
   </tr>
   <tr>
-    <td>mv_pineda_like_altered</td>
+    <td>mv_gabriel_like_altered</td>
     <td>2.23</td>
     <td>2.00</td>
     <td>0.64</td>
@@ -1914,17 +1947,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_test_result</td>
-    <td>1.98</td>
-    <td>1.00</td>
-    <td>1.27</td>
-    <td>64.21%</td>
-    <td>4</td>
-    <td>31.85%</td>
-    <td>-57.80%</td>
-    <td>1</td>
-  </tr>
-  <tr>
     <td>mv_parenting_order_altered</td>
     <td>0.42</td>
     <td>0.00</td>
@@ -1958,6 +1980,28 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
+    <td>mv_investigation_tested</td>
+    <td>0.38</td>
+    <td>0.00</td>
+    <td>0.51</td>
+    <td>135.39%</td>
+    <td>2</td>
+    <td>25.45%</td>
+    <td>-63.60%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_rep_firstlight_altered</td>
+    <td>0.43</td>
+    <td>0.00</td>
+    <td>0.64</td>
+    <td>146.90%</td>
+    <td>3</td>
+    <td>21.25%</td>
+    <td>-64.20%</td>
+    <td>0</td>
+  </tr>
+  <tr>
     <td>mv_d_oath_altered</td>
     <td>0.38</td>
     <td>0.00</td>
@@ -1980,17 +2024,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_troubled_child_like_altered</td>
-    <td>0.38</td>
-    <td>0.00</td>
-    <td>0.57</td>
-    <td>148.50%</td>
-    <td>2</td>
-    <td>28.51%</td>
-    <td>-66.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
     <td>mv_cm_policing_altered</td>
     <td>0.34</td>
     <td>0.00</td>
@@ -1998,6 +2031,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>139.47%</td>
     <td>1</td>
     <td>47.42%</td>
+    <td>-66.00%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_troubled_child_like_altered</td>
+    <td>0.38</td>
+    <td>0.00</td>
+    <td>0.57</td>
+    <td>148.50%</td>
+    <td>2</td>
+    <td>28.51%</td>
     <td>-66.00%</td>
     <td>0</td>
   </tr>
@@ -2047,13 +2091,13 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>mv_technology_tested</td>
-    <td>0.74</td>
+    <td>0.78</td>
     <td>1.00</td>
-    <td>0.44</td>
-    <td>59.95%</td>
-    <td>1</td>
-    <td>44.12%</td>
-    <td>-73.60%</td>
+    <td>0.48</td>
+    <td>61.84%</td>
+    <td>2</td>
+    <td>23.99%</td>
+    <td>-72.00%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -2064,6 +2108,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>183.15%</td>
     <td>1</td>
     <td>42.13%</td>
+    <td>-77.00%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_charisma_tested</td>
+    <td>0.23</td>
+    <td>0.00</td>
+    <td>0.43</td>
+    <td>184.16%</td>
+    <td>2</td>
+    <td>21.36%</td>
     <td>-77.00%</td>
     <td>0</td>
   </tr>
@@ -2079,14 +2134,14 @@ Mon Dec 21 17:49:33 CET 2026
     <td>2</td>
   </tr>
   <tr>
-    <td>mv_rep_firstlight_altered</td>
-    <td>0.20</td>
+    <td>mv_insight_tested</td>
+    <td>0.21</td>
     <td>0.00</td>
-    <td>0.40</td>
-    <td>198.96%</td>
-    <td>1</td>
-    <td>40.19%</td>
-    <td>-79.80%</td>
+    <td>0.43</td>
+    <td>208.19%</td>
+    <td>2</td>
+    <td>21.44%</td>
+    <td>-80.40%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -2120,6 +2175,17 @@ Mon Dec 21 17:49:33 CET 2026
     <td>2</td>
     <td>18.88%</td>
     <td>-85.20%</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>mv_leadership_tested</td>
+    <td>0.14</td>
+    <td>0.00</td>
+    <td>0.35</td>
+    <td>246.06%</td>
+    <td>1</td>
+    <td>34.94%</td>
+    <td>-85.80%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -2167,14 +2233,14 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_insight_tested</td>
-    <td>0.07</td>
+    <td>mv_etiquette_tested</td>
+    <td>0.08</td>
     <td>0.00</td>
-    <td>0.26</td>
-    <td>364.86%</td>
-    <td>1</td>
-    <td>25.54%</td>
-    <td>-93.00%</td>
+    <td>0.28</td>
+    <td>353.60%</td>
+    <td>2</td>
+    <td>13.79%</td>
+    <td>-92.40%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -2189,17 +2255,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>0</td>
   </tr>
   <tr>
-    <td>mv_investigation_tested</td>
-    <td>0.04</td>
-    <td>0.00</td>
-    <td>0.19</td>
-    <td>517.99%</td>
-    <td>1</td>
-    <td>18.65%</td>
-    <td>-96.40%</td>
-    <td>0</td>
-  </tr>
-  <tr>
     <td>mv_larceny_tested</td>
     <td>0.02</td>
     <td>0.00</td>
@@ -2208,28 +2263,6 @@ Mon Dec 21 17:49:33 CET 2026
     <td>1</td>
     <td>15.32%</td>
     <td>-97.60%</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>mv_charisma_tested</td>
-    <td>0.02</td>
-    <td>0.00</td>
-    <td>0.14</td>
-    <td>700.70%</td>
-    <td>1</td>
-    <td>14.01%</td>
-    <td>-98.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>mv_etiquette_tested</td>
-    <td>0.01</td>
-    <td>0.00</td>
-    <td>0.09</td>
-    <td>1114.67%</td>
-    <td>1</td>
-    <td>8.92%</td>
-    <td>-99.20%</td>
     <td>0</td>
   </tr>
   <tr>
@@ -2479,17 +2512,6 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>heat</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00%</td>
-    <td>0</td>
-    <td>0.00%</td>
-    <td>-100.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>intel</td>
     <td>0.00</td>
     <td>0.00</td>
     <td>0.00</td>
@@ -3051,17 +3073,6 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>mv_leadership_altered</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00%</td>
-    <td>0</td>
-    <td>0.00%</td>
-    <td>-100.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>mv_leadership_tested</td>
     <td>0.00</td>
     <td>0.00</td>
     <td>0.00</td>
@@ -3909,17 +3920,6 @@ Mon Dec 21 17:49:33 CET 2026
   </tr>
   <tr>
     <td>mv_heat_tested</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00</td>
-    <td>0.00%</td>
-    <td>0</td>
-    <td>0.00%</td>
-    <td>-100.00%</td>
-    <td>0</td>
-  </tr>
-  <tr>
-    <td>mv_intel_altered</td>
     <td>0.00</td>
     <td>0.00</td>
     <td>0.00</td>
